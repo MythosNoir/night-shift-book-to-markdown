@@ -1,0 +1,39 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and temporary files
+.env
+*.tmp
+*.log
+
+# Personal ebook files
+*.epub
+*.pdf
+*.azw
+*.azw3
+*.mobi
+*.fb2
+
+# Night Shift scan data and generated reports
+.book_batch_scan_cache.json
+duplicate_report.md
+conversion_log.md
+conversion_diagnostics.log
+*.partial.md
+
+# Local state and databases
+jobs.json
+theme.json
+*.sqlite
+*.sqlite3
+*.db
+
+# Windows
+Thumbs.db
+Desktop.ini
