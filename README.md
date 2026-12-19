@@ -1,6 +1,6 @@
 # Night Shift
 
-Night Shift is a Tkinter application for batch-converting ebook collections to Markdown. It scans selected folders, groups exact and likely duplicates, selects a preferred copy, and converts books while preserving the source folder structure.
+Night Shift is a Tkinter application for batch-converting ebook collections to Markdown. It scans selected folders, groups exact and likely duplicates, selects a preferred copy, and converts books while preserving the source folder structure. If you want to search your Markdown files, we recommend using Mentat: https://github.com/MythosNoir/mentat-corpus-search/
 
 ## Features
 
