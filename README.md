@@ -14,6 +14,8 @@ Night Shift is a Tkinter application for batch-converting ebook collections to M
 
 Images and links are represented as text placeholders; image files are not extracted or embedded in the Markdown. PDF OCR is optional, uses English, and may produce errors. Review conversion output, especially OCR output.
 
+OCR will default to converting a page in a PDF if there are more than 8% suspicious characters. 
+
 ## Requirements
 
 - Python 3.15 with Tkinter.
