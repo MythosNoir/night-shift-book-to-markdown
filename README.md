@@ -16,7 +16,7 @@ Images and links are represented as text placeholders; image files are not extra
 
 OCR will default to converting a page in a PDF if there are more than 8% corrupted / unreadable characters. This means that some pages with a small amount of corrupted / unreadable characters may not result in readable text; always review Markdown output. 
 
-## Requirements
+## Requirements (Windows; macOS/Linux, see below)
 
 - Python 3.15 with Tkinter.
 - PyMuPDF, installed from `requirements.txt`.
