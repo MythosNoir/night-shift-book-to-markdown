@@ -16,7 +16,7 @@ Images and links are represented as text placeholders; image files are not extra
 
 ## Requirements
 
-- Windows and Python 3.15 with Tkinter.
+- Python 3.15 with Tkinter.
 - PyMuPDF, installed from `requirements.txt`.
 - Pandoc, installed separately and available on `PATH`.
 - Calibre, installed separately; its `ebook-convert` command must be available on `PATH`.
@@ -61,15 +61,7 @@ Also install Tesseract and its English language data. The app looks for `eng.tra
 
 ## Output and privacy
 
-Choose a destination folder outside the repository. Night Shift writes converted Markdown, a scan cache, reports, and diagnostics there. Reports and diagnostics can include book titles and full local file paths, so inspect them before sharing.
-
-Do not commit ebooks, converted Markdown, caches, reports, or logs to GitHub. Keep personal source files and conversion output outside the repository.
-
-The saved job queue and theme preference are stored locally in the user's application-data folder. They are not intended to be committed to the repository.
-
-## Validation
-
-The GUI has launched with Python 3.15.0. PyMuPDF 1.28.2 installed and imported, and Pandoc 3.13 and Calibre 9.19.0 were available on `PATH`. These checks confirm basic startup and dependency availability; test each conversion workflow with your own sample files before relying on it.
+Choose a destination folder outside the repository. Night Shift writes converted Markdown, a scan cache, reports, and diagnostics there. Reports and diagnostics can include book titles and full local file paths, so inspect them before sharing. This is all done locally.
 
 ## License
 
